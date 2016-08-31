@@ -1,4 +1,4 @@
-#Deploy irgsh builder
+#Deploy Irgsh
 ### Install Python Version Manager
 Install Python Version Manager [Pyenv](https://github.com/yyuu/pyenv) 
 
@@ -12,10 +12,15 @@ sudo apt install lzma-dev lzma liblzma5 liblzma-dev pkg-config
 pyenv install 2.7.7
 ```
 
+###Set default Python
+```
+pyenv global 2.7.7
+```
 ###Install Library
 ```
 pip install pyliblzma
 pip install chardet
 ```
 
+### Deploy Irgsh Builder
 Deploy [irgsh node](https://github.com/BlankOn/irgsh-node/blob/master/docs/install.id.md)
