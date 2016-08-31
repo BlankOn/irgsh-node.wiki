@@ -18,7 +18,7 @@ pyenv global 2.7.7
 ```
 ###Install Library
 ```
-pip install pyliblzma
+pip install pyliblzma==0.5.2
 pip install chardet
 ```
 
